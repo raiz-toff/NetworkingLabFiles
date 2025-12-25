@@ -1,0 +1,1056 @@
+annotations:
+  - border_color: '#40F11F'
+    border_radius: 12
+    border_style: ''
+    color: '#00000000'
+    rotation: 0
+    thickness: 4
+    type: rectangle
+    x1: 0.0
+    y1: 0.0
+    x2: 240.0
+    y2: 120.0
+    z_index: 0
+  - border_color: '#87FF04'
+    border_radius: 12
+    border_style: ''
+    color: '#00000000'
+    rotation: 0
+    thickness: 4
+    type: rectangle
+    x1: -1040.0
+    y1: -200.0
+    x2: 240.0
+    y2: 120.0
+    z_index: 0
+  - border_color: '#22E629'
+    border_radius: 12
+    border_style: ''
+    color: '#00000000'
+    rotation: 0
+    thickness: 4
+    type: rectangle
+    x1: -480.0
+    y1: 200.0
+    x2: 240.0
+    y2: 120.0
+    z_index: 0
+  - border_color: '#141CE4'
+    border_radius: 12
+    border_style: ''
+    color: '#00000000'
+    rotation: 0
+    thickness: 4
+    type: rectangle
+    x1: -960.0
+    y1: 0.0
+    x2: 240.0
+    y2: 120.0
+    z_index: 0
+  - border_color: '#FF0000'
+    border_radius: 12
+    border_style: ''
+    color: '#00000000'
+    rotation: 0
+    thickness: 4
+    type: rectangle
+    x1: -120.0
+    y1: 200.0
+    x2: 240.0
+    y2: 120.0
+    z_index: 0
+  - border_color: '#141CE4'
+    border_radius: 12
+    border_style: ''
+    color: '#00000000'
+    rotation: 0
+    thickness: 4
+    type: rectangle
+    x1: -840.0
+    y1: 200.0
+    x2: 240.0
+    y2: 120.0
+    z_index: 0
+  - border_color: '#EB1D1D'
+    border_radius: 21
+    border_style: ''
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 4
+    type: rectangle
+    x1: 80.0
+    y1: -240.0
+    x2: 160.0
+    y2: 160.0
+    z_index: 1
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: Desktop-1
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -920
+    y: -120
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: Desktop-2
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -880
+    y: 40
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: Desktop-4
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -680
+    y: 240
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: Desktop-5
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -760
+    y: 240
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: Desktop-6
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -400
+    y: 240
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: Desktop-8
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -40
+    y: 240
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: Desktop-9
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: 40
+    y: 240
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: Desktop-10
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: 80
+    y: 40
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n8
+    image_definition: null
+    label: Desktop-3
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -800
+    y: 40
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n9
+    image_definition: null
+    label: Desktop-7
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -320
+    y: 240
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: node.cfg
+        content: |-
+          # this is a shell script which will be sourced at boot
+          hostname inserthostname-here
+          # configurable user account
+          USERNAME=cisco
+          PASSWORD=cisco
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n10
+    image_definition: null
+    label: Desktop-11
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: 160
+    y: 40
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3402 bytes
+          !
+          ! Last configuration change at 07:57:40 UTC Thu Dec 25 2025
+          !
+          version 17.16
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          !
+          hostname Manged_Switch
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          no aaa new-model
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip audit notify log
+          ip audit po max-events 100
+          ip cef
+          login on-success log
+          no ipv6 cef
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          memory free low-watermark processor 79497
+          !
+          !
+          spanning-tree mode rapid-pvst
+          spanning-tree extend system-id
+          !
+          !
+          vlan internal allocation policy ascending
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 192.168.10.35 255.255.255.240
+          !
+          interface Ethernet0/0
+           description Sales_Department
+           switchport access vlan 20
+           switchport mode access
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet0/1
+           description Sales_Department
+           switchport access vlan 20
+           switchport mode access
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet0/2
+           switchport access vlan 10
+           switchport mode access
+           switchport nonegotiate
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet0/3
+           switchport access vlan 10
+           switchport trunk native vlan 99
+           switchport trunk allowed vlan 10,20,30,99
+           switchport mode access
+           switchport nonegotiate
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet1/0
+           switchport access vlan 10
+           switchport mode access
+           switchport nonegotiate
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet1/1
+           switchport access vlan 10
+           switchport mode access
+           switchport nonegotiate
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet1/2
+           description Sales_Department
+           switchport access vlan 20
+           switchport mode access
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet1/3
+           description Sales_Department
+           switchport access vlan 20
+           switchport mode access
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet2/0
+           switchport access vlan 30
+           switchport mode access
+           switchport nonegotiate
+           switchport port-security mac-address sticky
+           spanning-tree portfast
+           spanning-tree bpdufilter enable
+          !
+          interface Ethernet2/1
+           switchport access vlan 30
+           switchport mode access
+           switchport nonegotiate
+           switchport port-security mac-address sticky
+           spanning-tree portfast
+           spanning-tree bpdufilter enable
+          !
+          interface Ethernet2/2
+           description Sales_Department
+           switchport access vlan 20
+           switchport mode access
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet2/3
+           description Sales_Department
+           switchport access vlan 20
+           switchport mode access
+           switchport port-security mac-address sticky
+          !
+          interface Ethernet3/0
+           switchport trunk encapsulation dot1q
+           switchport trunk native vlan 99
+           switchport mode trunk
+          !
+          interface Ethernet3/1
+           switchport access vlan 30
+           switchport mode access
+           switchport nonegotiate
+           switchport port-security mac-address sticky
+           spanning-tree portfast
+           spanning-tree bpdufilter enable
+          !
+          interface Ethernet3/2
+           shutdown
+          !
+          interface Ethernet3/3
+           shutdown
+          !
+          interface Vlan10
+           description HR_Data_vlan
+           no ip address
+          !
+          interface Vlan20
+           description Sales_Data_Vlan
+           no ip address
+          !
+          interface Vlan99
+           no ip address
+          !
+          ip forward-protocol nd
+          ip forward-protocol udp
+          !
+          !
+          ip http server
+          ip http secure-server
+          ip ssh bulk-mode 131072
+          !
+          no logging btrace
+          !
+          !
+          !
+          control-plane
+          !
+          !
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n11
+    image_definition: null
+    label: ManagedSwitch
+    node_definition: ioll2-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: -400
+    y: -160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: Ethernet1/0
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: Ethernet1/1
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i7
+        label: Ethernet1/2
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i8
+        label: Ethernet1/3
+        mac_address: null
+        type: physical
+        slot: 7
+      - id: i9
+        label: Ethernet2/0
+        mac_address: null
+        type: physical
+        slot: 8
+      - id: i10
+        label: Ethernet2/1
+        mac_address: null
+        type: physical
+        slot: 9
+      - id: i11
+        label: Ethernet2/2
+        mac_address: null
+        type: physical
+        slot: 10
+      - id: i12
+        label: Ethernet2/3
+        mac_address: null
+        type: physical
+        slot: 11
+      - id: i13
+        label: Ethernet3/0
+        mac_address: null
+        type: physical
+        slot: 12
+      - id: i14
+        label: Ethernet3/1
+        mac_address: null
+        type: physical
+        slot: 13
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 1522 bytes
+          !
+          ! Last configuration change at 07:56:53 UTC Thu Dec 25 2025
+          !
+          version 17.16
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          !
+          hostname Router1
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          no aaa new-model
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip cef
+          login on-success log
+          no ipv6 cef
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          memory free low-watermark processor 79983
+          !
+          !
+          spanning-tree mode rapid-pvst
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Ethernet0/0
+           no ip address
+          !
+          interface Ethernet0/0.10
+           description HR_Data_Vlan
+           encapsulation dot1Q 10
+           ip address 192.168.10.1 255.255.255.240
+           ip helper-address 192.168.10.34
+          !
+          interface Ethernet0/0.20
+           description Sales_Data_Vlan
+           encapsulation dot1Q 20
+           ip address 192.168.10.17 255.255.255.240
+           ip helper-address 192.168.10.34
+          !
+          interface Ethernet0/0.30
+           description IT_MGMT_Vlan
+           encapsulation dot1Q 30
+           ip address 192.168.10.33 255.255.255.240
+           ip helper-address 192.168.10.34
+          !
+          interface Ethernet0/0.99
+           description Native_Vlan
+           encapsulation dot1Q 99 native
+           ip address 192.168.10.49 255.255.255.240
+          !
+          interface Ethernet0/1
+           no ip address
+           shutdown
+          !
+          interface Ethernet0/2
+           no ip address
+           shutdown
+          !
+          interface Ethernet0/3
+           no ip address
+           shutdown
+          !
+          ip forward-protocol nd
+          ip forward-protocol udp
+          !
+          !
+          ip http server
+          ip http secure-server
+          ip ssh bulk-mode 131072
+          no logging btrace
+          !
+          !
+          !
+          control-plane
+          !
+          !
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login
+           transport input ssh
+          !
+          !
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n12
+    image_definition: null
+    label: Router1
+    node_definition: iol-xe
+    parameters: {}
+    ram: null
+    tags: []
+    x: -400
+    y: -400
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: Ethernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: Ethernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: Ethernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: Ethernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: hosts
+        content: |-
+          # insert more commands here
+          ip address add dev eth0 192.168.10.34
+          # ip link set dev eth1 up
+          #
+          # keep the next line to indicate that the machine is ready
+          echo "READY" >/dev/console
+          exit 0
+      - name: dnsmasq.conf
+        content: |-
+          # --- DNS Settings ---
+          interface=eth0
+          server=8.8.8.8
+          domain-needed
+          bogus-priv
+          dhcp-option=6,8.8.8.8,8.8.4.4
+          domain=Office.local
+
+          # VLAN 10 - HR_Department
+          # Note the 'set:' and 'tag:' additions
+          dhcp-range=set:vlan10,192.168.10.5,192.168.10.14,255.255.255.240,12h
+          dhcp-option=tag:vlan10,option:router,192.168.10.1
+
+          # VLAN 20 - Sales_Department
+          dhcp-range=set:vlan20,192.168.10.21,192.168.10.30,255.255.255.240,12h
+          dhcp-option=tag:vlan20,option:router,192.168.10.17
+
+          # VLAN 30 - IT_Department
+          dhcp-range=set:vlan30,192.168.10.37,192.168.10.46,255.255.255.240,12h
+          dhcp-option=tag:vlan30,option:router,192.168.10.33
+
+          # --- Logging ---
+          log-queries
+          log-dhcp
+      - name: boot.sh
+        content: |-
+          # insert more commands here
+          ip address add dev eth0 192.168.10.34/28
+          # ip link set dev eth1 up
+          #
+          # keep the next line to indicate that the machine is ready
+          echo "READY" >/dev/console
+          exit 0
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n13
+    image_definition: null
+    label: dnsmasq-0
+    node_definition: dnsmasq
+    parameters: {}
+    ram: null
+    tags: []
+    x: 160
+    y: -160
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i1
+        label: eth1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i2
+        label: eth2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i3
+        label: eth3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n14
+    image_definition: null
+    label: Desktop-0
+    node_definition: desktop
+    parameters: {}
+    ram: null
+    tags: []
+    x: -1000
+    y: -160
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+links:
+  - id: l0
+    n1: n0
+    n2: n11
+    i1: i0
+    i2: i2
+    conditioning: {}
+    label: desktop-1-eth0<->iol-l2-0-Ethernet0/1
+  - id: l1
+    n1: n1
+    n2: n11
+    i1: i0
+    i2: i3
+    conditioning: {}
+    label: desktop-2-eth0<->iol-l2-0-Ethernet0/2
+  - id: l2
+    n1: n8
+    n2: n11
+    i1: i0
+    i2: i4
+    conditioning: {}
+    label: desktop-3-eth0<->iol-l2-0-Ethernet0/3
+  - id: l3
+    n1: n2
+    n2: n11
+    i1: i0
+    i2: i5
+    conditioning: {}
+    label: Desktop-4-eth0<->iol-l2-0-Ethernet1/0
+  - id: l4
+    n1: n3
+    n2: n11
+    i1: i0
+    i2: i6
+    conditioning: {}
+    label: Desktop-5-eth0<->iol-l2-0-Ethernet1/1
+  - id: l5
+    n1: n4
+    n2: n11
+    i1: i0
+    i2: i7
+    conditioning: {}
+    label: Desktop-6-eth0<->iol-l2-0-Ethernet1/2
+  - id: l6
+    n1: n9
+    n2: n11
+    i1: i0
+    i2: i8
+    conditioning: {}
+    label: Desktop-7-eth0<->iol-l2-0-Ethernet1/3
+  - id: l7
+    n1: n5
+    n2: n11
+    i1: i0
+    i2: i9
+    conditioning: {}
+    label: Desktop-8-eth0<->iol-l2-0-Ethernet2/0
+  - id: l8
+    n1: n6
+    n2: n11
+    i1: i0
+    i2: i10
+    conditioning: {}
+    label: Desktop-9-eth0<->iol-l2-0-Ethernet2/1
+  - id: l9
+    n1: n7
+    n2: n11
+    i1: i0
+    i2: i11
+    conditioning: {}
+    label: Desktop-10-eth0<->iol-l2-0-Ethernet2/2
+  - id: l10
+    n1: n10
+    n2: n11
+    i1: i0
+    i2: i12
+    conditioning: {}
+    label: Desktop-11-eth0<->iol-l2-0-Ethernet2/3
+  - id: l11
+    n1: n11
+    n2: n12
+    i1: i13
+    i2: i1
+    conditioning: {}
+    label: iol-l2-0-Ethernet3/0<->iol-0-Ethernet0/0
+  - id: l12
+    n1: n11
+    n2: n13
+    i1: i14
+    i2: i0
+    conditioning: {}
+    label: ManagedSwitch-Ethernet3/1<->dnsmasq-0-eth0
+  - id: l13
+    n1: n14
+    n2: n11
+    i1: i0
+    i2: i1
+    conditioning: {}
+    label: Desktop-0-eth0<->ManagedSwitch-Ethernet0/0
+lab:
+  description: The "Office Setup" (VLANs + DHCP + ROAS)
+  notes: |-
+    Visit
+
+    https://rajkumarneupane.com/projects/
+
+    For full Documentation
+  title: Office Setup
+  version: 0.3.0
